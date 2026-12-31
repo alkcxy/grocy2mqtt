@@ -98,7 +98,7 @@ jobs:
       # Built for the runner's own architecture so it can actually be started
       # below. The multi-arch build reuses this layer cache.
       - name: Build image for the smoke test
-        uses: docker/build-push-action@v5
+        uses: docker/build-push-action@v7
         with:
           context: .
           load: true
@@ -148,7 +148,7 @@ jobs:
             type=raw,value=${{ github.head_ref }},enable=${{ github.event_name == 'pull_request' }}
 
       - name: Build and push
-        uses: docker/build-push-action@v5
+        uses: docker/build-push-action@v7
         with:
           context: .
           platforms: linux/amd64,linux/arm64
