@@ -18,7 +18,7 @@ dependencies = [
     # CallbackAPIVersion and on_connect/on_disconnect grow new parameters.
     # app.py is written against the 1.x callback signatures, so the major
     # version is capped until someone deliberately ports the callbacks.
-    "paho-mqtt>=1.6.1,<2",
+    "paho-mqtt>=1.6.1,<3",
 ]
 
 # app.py is a script at the repository root, not an installable package: there
